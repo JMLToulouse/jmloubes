@@ -390,6 +390,19 @@ def venue(etype, kind, f):
     return latex_to_text(v)
 
 
+# Details that may follow the name of a journal or conference and are not part of it:
+# "(to appear)", "(Spotlight)", page numbers, "..., AI for Social Impact track".
+VENUE_NOTE = re.compile(r"(?:\s*\((?:to appear|spotlight|oral)\)|,\s*\d+\s*[-–]\s*\d+|,\s*[^,]*\btrack)+$", re.I)
+
+
+def split_venue(kind, v):
+    """(name, note) of a journal or conference, whose name is shown in bold; ("", "") otherwise."""
+    if kind not in ("journal", "conference") or not v:
+        return "", ""
+    m = VENUE_NOTE.search(v)
+    return (v[:m.start()], v[m.start():]) if m else (v, "")
+
+
 def month_num(raw):
     raw = (raw or "").strip().lower()[:3]
     if raw.isdigit():
@@ -416,6 +429,8 @@ def convert(entry, themes, source):
     authors = [format_author(a) for a in re.split(r"\s+and\s+", f.get("author", "")) if a.strip()]
     year = re.sub(r"\D", "", f.get("year", ""))[:4]
     arxiv = ARXIV_ID.search(" ".join(["arxiv:" + f.get("eprint", ""), f.get("journal", ""), url, f.get("note", "")]))
+    full_venue = venue(etype, kind, f)
+    venue_name, venue_note = split_venue(kind, full_venue)
     return {
         "key": entry["key"],
         "type": kind,
@@ -423,8 +438,10 @@ def convert(entry, themes, source):
         "title": latex_to_text(f.get("title", "")),
         "authors": authors,
         "me": [HIGHLIGHT_AUTHOR in a for a in authors],
-        "venue": venue(etype, kind, f),
-        "abbr": venue_abbr(kind, venue(etype, kind, f), f),
+        "venue": full_venue,
+        "venue_name": venue_name,
+        "venue_note": venue_note,
+        "abbr": venue_abbr(kind, full_venue, f),
         "year": int(year) if year else 0,
         "month": month_num(f.get("month")),
         "doi": doi,

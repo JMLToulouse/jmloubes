@@ -79,15 +79,15 @@ Selected publications
 ======
 H-index 36, more than 100 publications in mathematics and machine learning. Full list on [HAL](https://hal.science/search/index/?q=authIdHal_s:jean-michel-loubes) and [Google Scholar](https://scholar.google.com/citations?user=FOjlzgoAAAAJ).
 
-* *On the Comparison of Optimizers for Imbalanced Learning* — ICLR (2027), with C. Lezane, F. Bachoc, J. Bolte
-* *OT-FairBoost: Optimal Transport-Guided Gradient Boosting for Fairness Regularization on Tabular Data* — AAAI (2027), with V. Shilova, A. Sakho, Y. Boumoussou, L. Risser, E. Malherbe
-* *Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage* — AAAI (2027), with A. Guerra-Adames, M. Avalos, O. Doremus, C. Gil-Jardiné, E. Lagarde
-* *Token-Efficient Change Detection in LLM APIs* — ICML (2026), with T. Chauvin, C. Lalanne, E. Le Merrer, F. Taïani, G. Tredan
-* *When majority rules, minority loses* — NeurIPS (2025)
-* *Improving learning theory with kernels* — Annals of Statistics (2025)
-* *Counterfactuals with optimal transport* — JMLR (2024)
-* *Diversity-preserving K-armed bandits* — TMLR (2023)
-* *Obtaining fairness using optimal transport theory* — ICML (2019)
+* *On the Comparison of Optimizers for Imbalanced Learning* — **ICLR** (2027), with C. Lezane, F. Bachoc, J. Bolte
+* *OT-FairBoost: Optimal Transport-Guided Gradient Boosting for Fairness Regularization on Tabular Data* — **AAAI** (2027), with V. Shilova, A. Sakho, Y. Boumoussou, L. Risser, E. Malherbe
+* *Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage* — **AAAI** (2027), with A. Guerra-Adames, M. Avalos, O. Doremus, C. Gil-Jardiné, E. Lagarde
+* *Token-Efficient Change Detection in LLM APIs* — **ICML** (2026), with T. Chauvin, C. Lalanne, E. Le Merrer, F. Taïani, G. Tredan
+* *When majority rules, minority loses* — **NeurIPS** (2025)
+* *Improving learning theory with kernels* — **Annals of Statistics** (2025)
+* *Counterfactuals with optimal transport* — **JMLR** (2024)
+* *Diversity-preserving K-armed bandits* — **TMLR** (2023)
+* *Obtaining fairness using optimal transport theory* — **ICML** (2019)
 
 Talks & invitations
 ======
