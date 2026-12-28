@@ -61,7 +61,7 @@
 - name: "Sena Ozgunay"
   status: "former"
   start: "2023"
-  end: "2026"
+  end: "12/2026"
   title: "Réseaux de neurones sur graphes explicables pour la détection et le diagnostic d'anomalies"
   with: ["Louise Travé-Massuyès"]
   context: "CIFRE Continental"
@@ -72,7 +72,7 @@
 - name: "Mahdi Tavassoli Kejani"
   status: "former"
   start: "2023"
-  end: "2026"
+  end: "12/2026"
   title: "Réduction du biais algorithmique pour des réseaux de neurones sur des graphes avec des méthodes contrefactuelles"
   with: []
   context: "TUPLES European project"

@@ -91,6 +91,37 @@
   "app": ""
  },
  {
+  "key": "lezane:hal-05775266",
+  "type": "conference",
+  "themes": [
+   "machine-learning"
+  ],
+  "title": "On the Comparison of Optimizers for Imbalanced Learning",
+  "authors": [
+   "Clément Lezane",
+   "François Bachoc",
+   "Jérôme Bolte",
+   "Jean-Michel Loubes"
+  ],
+  "me": [
+   false,
+   false,
+   false,
+   true
+  ],
+  "venue": "ICLR 2027 - 15th International Conference on Learning Representations",
+  "abbr": "ICLR",
+  "year": 2027,
+  "month": 4,
+  "doi": "",
+  "url": "https://hal.science/hal-05775266",
+  "pdf": "https://hal.science/hal-05775266v1/file/HAL.pdf",
+  "hal": "https://hal.science/hal-05775266",
+  "arxiv": "2610.06421",
+  "code": "",
+  "app": ""
+ },
+ {
   "key": "guerraadames2027growingold",
   "type": "conference",
   "themes": [
@@ -718,37 +749,6 @@
   "app": ""
  },
  {
-  "key": "lezane:hal-05775266",
-  "type": "preprint",
-  "themes": [
-   "machine-learning"
-  ],
-  "title": "On the Comparison of Optimizers for Imbalanced Learning",
-  "authors": [
-   "Clément Lezane",
-   "François Bachoc",
-   "Jérôme Bolte",
-   "Jean-Michel Loubes"
-  ],
-  "me": [
-   false,
-   false,
-   false,
-   true
-  ],
-  "venue": "arXiv",
-  "abbr": "Preprint",
-  "year": 2026,
-  "month": 10,
-  "doi": "",
-  "url": "https://hal.science/hal-05775266",
-  "pdf": "https://hal.science/hal-05775266v1/file/HAL.pdf",
-  "hal": "https://hal.science/hal-05775266",
-  "arxiv": "2610.06421",
-  "code": "",
-  "app": ""
- },
- {
   "key": "gsferrere2026minimaxaddit",
   "type": "preprint",
   "themes": [
@@ -856,7 +856,7 @@
    "evaluation-of-ai",
    "statistics-and-data-science"
   ],
-  "title": "Generalized Functional ANOVA in Closed-Form: A Unified View of Additive Explanations",
+  "title": "A Structural Characterization of Generalized Functional ANOVA",
   "authors": [
    "Baptiste Ferrere",
    "Nicolas Bousquet",

@@ -54,7 +54,7 @@ VENUE_RANK = [
     # Journals, national and other outlets
     "Stat. Soc.", "RSTI-ISI", "Dalloz IP/IT", "Book chapter",
     # Conferences, top tier
-    "NeurIPS", "ICML", "CVPR", "ECCV", "EMNLP", "AISTATS", "AAAI",
+    "NeurIPS", "ICML", "ICLR", "CVPR", "ECCV", "EMNLP", "AISTATS", "AAAI",
     # Conferences, strong
     "SaTML", "ECML PKDD", "ECAI", "MICCAI", "ICASSP", "ICMI", "ACL Findings",
     # Conferences, other
@@ -74,6 +74,7 @@ def venue_rank(p):
 VENUE_ABBR = [
     (r"neurips|neural information processing", "NeurIPS"),
     (r"\bicml\b|international conference on machine learning(?!, optimization)", "ICML"),
+    (r"\biclr\b|conference on learning representations", "ICLR"),
     (r"satml|secure and trustworthy machine learning", "SaTML"),
     (r"aistats", "AISTATS"),
     (r"\baaai\b", "AAAI"),

@@ -3,6 +3,12 @@
 
 - date: December 2026
   text: >-
+    Our article <a href="https://arxiv.org/abs/2610.06421">On the Comparison of Optimizers for Imbalanced Learning</a>
+    (Clément Lezane, François Bachoc, Jérôme Bolte, Jean-Michel Loubes) has been accepted to
+    <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a> (San Francisco).
+
+- date: December 2026
+  text: >-
     Our article <a href="https://arxiv.org/abs/2612.16769">Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals</a>
     (Ariel Guerra-Adames, Marta Avalos, Océane Doremus, Cédric Gil-Jardiné, Emmanuel Lagarde, Jean-Michel Loubes) has been
     accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (Montréal), AI for Social Impact track.
