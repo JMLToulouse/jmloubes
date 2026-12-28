@@ -157,6 +157,43 @@
   "app": ""
  },
  {
+  "key": "shilova:hal-05706876",
+  "type": "conference",
+  "themes": [
+   "optimal-transport",
+   "evaluation-of-ai",
+   "machine-learning"
+  ],
+  "title": "OT-FairBoost: Optimal Transport-Guided Gradient Boosting for Fairness Regularization on Tabular Data",
+  "authors": [
+   "Veronika Shilova",
+   "Abdoulaye Sakho",
+   "Younes Boumoussou",
+   "Laurent Risser",
+   "Jean-Michel Loubes",
+   "Emmanuel Malherbe"
+  ],
+  "me": [
+   false,
+   false,
+   false,
+   false,
+   true,
+   false
+  ],
+  "venue": "AAAI 2027 - 41st AAAI Conference on Artificial Intelligence",
+  "abbr": "AAAI",
+  "year": 2027,
+  "month": 2,
+  "doi": "",
+  "url": "https://hal.science/hal-05706876",
+  "pdf": "https://hal.science/hal-05706876v1/file/Fair_Forests_preprint.pdf",
+  "hal": "https://hal.science/hal-05706876",
+  "arxiv": "2607.28014",
+  "code": "",
+  "app": ""
+ },
+ {
   "key": "etienne:hal-05889102",
   "type": "conference",
   "themes": [
@@ -774,43 +811,6 @@
   "pdf": "",
   "hal": "",
   "arxiv": "2609.39212",
-  "code": "",
-  "app": ""
- },
- {
-  "key": "shilova:hal-05706876",
-  "type": "preprint",
-  "themes": [
-   "optimal-transport",
-   "evaluation-of-ai",
-   "machine-learning"
-  ],
-  "title": "OT-FairBoost: Optimal Transport-Guided Gradient Boosting for Fairness Regularization on Tabular Data",
-  "authors": [
-   "Veronika Shilova",
-   "Abdoulaye Sakho",
-   "Younes Boumoussou",
-   "Laurent Risser",
-   "Jean-Michel Loubes",
-   "Emmanuel Malherbe"
-  ],
-  "me": [
-   false,
-   false,
-   false,
-   false,
-   true,
-   false
-  ],
-  "venue": "arXiv",
-  "abbr": "Preprint",
-  "year": 2026,
-  "month": 7,
-  "doi": "",
-  "url": "https://hal.science/hal-05706876",
-  "pdf": "https://hal.science/hal-05706876v1/file/Fair_Forests_preprint.pdf",
-  "hal": "https://hal.science/hal-05706876",
-  "arxiv": "2607.28014",
   "code": "",
   "app": ""
  },

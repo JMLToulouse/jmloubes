@@ -9,9 +9,12 @@
 
 - date: December 2026
   text: >-
-    Our article <a href="https://arxiv.org/abs/2612.16769">Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals</a>
-    (Ariel Guerra-Adames, Marta Avalos, Océane Doremus, Cédric Gil-Jardiné, Emmanuel Lagarde, Jean-Michel Loubes) has been
-    accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (Montréal), AI for Social Impact track.
+    Two papers accepted at <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (Montréal):
+    <a href="https://arxiv.org/abs/2607.28014">OT-FairBoost: Optimal Transport-Guided Gradient Boosting for Fairness Regularization on Tabular Data</a>
+    (Veronika Shilova, Abdoulaye Sakho, Younes Boumoussou, Laurent Risser, Jean-Michel Loubes, Emmanuel Malherbe)
+    and, in the AI for Social Impact track,
+    <a href="https://arxiv.org/abs/2612.16769">Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals</a>
+    (Ariel Guerra-Adames, Marta Avalos, Océane Doremus, Cédric Gil-Jardiné, Emmanuel Lagarde, Jean-Michel Loubes).
 
 - date: December 2026
   text: >-
