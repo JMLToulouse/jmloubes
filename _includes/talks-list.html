@@ -1,0 +1,7 @@
+{% comment %} Recent talks, from _data/talks.yml. {% endcomment %}
+{% for group in site.data.talks %}
+<h3>{{ group.section }}</h3>
+<ul>
+{% for t in group.items %}<li><strong>{{ t.date }}:</strong> {{ t.text }}</li>
+{% endfor %}</ul>
+{% endfor %}

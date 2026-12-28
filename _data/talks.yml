@@ -1,0 +1,106 @@
+# Recent talks, shown on /talks/ and on the web CV (/cv/), newest first.
+# Each item: `date` and `text` (HTML, with a link to the event when there is one).
+
+- section: Invited talks and round tables
+  items:
+    - date: March 2027 (forthcoming)
+      text: >-
+        Round table <a href="https://www.cim-metrology.org/en/programme/round-tables">Metrology meets AI: Confidence in the
+        Age of Prediction</a>, International Metrology Congress (CIM 2027), Lyon
+    - date: December 2026
+      text: >-
+        <a href="https://xarxardi-ia.cat/la-xarxa-rdi-ia-impulsa-el-debat-sobre-la-confianca-lavaluacio-i-la-governanca-de-la-intelligencia-artificial/">Rethinking AI: What makes AI worth trusting?</a>,
+        Xarxa RDI-IA and <a href="https://trailab.org/">TRAILAB</a>, Barcelona
+    - date: November 2026
+      text: SAIDS 2.0, Indian Statistical Institute, Kolkata
+    - date: September 2026
+      text: >-
+        Round table “The AI Dilemma: Economic Model, Security, and What’s at Stake”,
+        <a href="https://3ia.univ-cotedazur.eu/ai-cluster-3ia-cote-dazur-days-2026">3IA Côte d’Azur Days 2026</a>, Sophia Antipolis
+    - date: July 2026
+      text: >-
+        <a href="https://acpr.banque-france.fr/system/files/2026-07/20260701_reunion_place_IA.pdf">Meeting on AI in the
+        financial sector</a>, ACPR (Banque de France), Paris
+    - date: March 2026
+      text: >-
+        Conference <a href="https://clusif.fr/agenda/conf-securisation-ia/">Systèmes d’IA : les comprendre et les défendre</a>,
+        Clusif, Campus Cyber
+    - date: March 2026
+      text: >-
+        <a href="https://datacraft.paris/event/labelia-reprise-des-meetups/">Labelia meetup</a>, Paris
+    - date: January 2026
+      text: >-
+        Chief Data Officers club of <a href="https://datacraft.paris/">datacraft</a>, Paris
+    - date: December 2025
+      text: >-
+        “When majority rules, minority loses”, <a href="https://eurips.cc/">EurIPS 2025</a> workshop
+        <a href="https://sites.google.com/view/towards-a-unified-view">Unifying Perspectives on Learning Biases</a>, Copenhagen
+    - date: November 2025
+      text: Optimal transport workshop of the Spanish Mathematical Society, Castro Urdiales
+    - date: July 2025
+      text: >-
+        <a href="https://www.inria-alumni.fr/en/event/journees-scientifiques-inesia-sur-l-evaluation-et-la-securite-de-l-ia/2025/07/08/70">INESIA
+        scientific days</a> on the evaluation and security of AI, Inria, Paris
+    - date: May 2025
+      text: >-
+        “Beyond fairness measures, discovering the bias in the algorithm”, SCOR Foundation workshop
+        <a href="https://foundation.scor.com/news/scor-foundation-workshop-confidence-and-fairness-scientific-foundations-ai-and-risk">Confidence
+        and Fairness: Scientific Foundations in AI and Risk</a>, Paris
+    - date: May 2025
+      text: >-
+        Talk on fairness evaluation, <a href="https://www.confiance.ai/">Confiance.ai</a>
+    - date: March 2025
+      text: >-
+        <a href="https://mathworkshops.wixsite.com/statsandot2025">Statistics and Optimal Transport</a> workshop, Columbia
+        University, New York
+    - date: February 2025
+      text: >-
+        “Bias in Algorithmic Decisions: detection and mitigation”,
+        <a href="https://sites.google.com/view/math4ai-2025/program/day-1">MAIA 2025</a>, Tunis
+    - date: February 2025
+      text: >-
+        <a href="https://polytechnique.edu/en/news/ai-summit-road-trustworthy-artificial-intelligence">World AI Summit 2025</a>
+    - date: January 2025
+      text: >-
+        “Les biais en IA : détecter la déloyauté d’un algorithme par des mesures locales”,
+        <a href="https://www.irt-systemx.fr/en/evenement/seminarsystemx-with-jean-michel-loubes/">Seminar@SystemX</a>
+        (<a href="https://www.youtube.com/watch?v=6SliICc_O-I">video</a>)
+    - date: September 2024
+      text: >-
+        “Les biais de l’intelligence artificielle”, AI and society week, University of Rennes
+        (<a href="https://video.univ-rennes.fr/permalink/v1268b4bbbb64zox96qf/">video</a>)
+    - date: June 2024
+      text: >-
+        “L’IA de confiance en médecine : danger des biais”, BioTechnoCentre day on AI in life sciences and health
+        (<a href="https://www.canal-u.tv/chaines/btc/9eme-journee-thematique-de-biotechnocentre-l-ia-dans-les-sciences-de-la-vie-et-de-la-7">video</a>)
+    - date: May 2024
+      text: >-
+        Keynote “Towards Compliance of AI Algorithms: Bias Analysis and Robustness”,
+        <a href="https://conferences.enbis.org/event/45/contributions/691/">ENBIS Spring Meeting</a>, Dortmund
+
+- section: Short courses
+  items:
+    - date: May 2025
+      text: >-
+        <a href="https://www.bcamath.org/events/bcamsocourse-20250519-mlmp/en/bcam-so-course/se-317/">Bias in Machine Learning:
+        the mathematical perspective</a>, BCAM, Bilbao
+    - date: January 2025
+      text: >-
+        “A mathematical point of view of legal compliance: from audit to bias mitigation”,
+        <a href="https://statmath2025.sciencesconf.org/page/programme?lang=fr">Journée de Statistique mathématique</a>, Institut
+        Henri Poincaré, Paris
+    - date: 2025
+      text: Trustworthy AI, Pamplona
+    - date: 2025
+      text: Fairness and bias mitigation, Universidad de Medellín
+
+- section: Public lectures
+  items:
+    - date: February 2026
+      text: >-
+        <a href="https://www.occitanie-ouest.cnrs.fr/fr/evenement/micro-conference-du-cerveau-naturel-lintelligence-artificielle">Du
+        cerveau naturel à l’intelligence artificielle</a>, CNRS Échappées inattendues, Toulouse
+    - date: December 2025
+      text: >-
+        <a href="https://www.inria-alumni.fr/en/event/conference-exceptionnelle-l-ia-sous-surveillance-traquer-les-biais-et-les-atteintes-aux-droits/2025/12/10/78">L’IA
+        sous surveillance : traquer les biais et les atteintes aux droits</a>, Inria Alumni, Paris

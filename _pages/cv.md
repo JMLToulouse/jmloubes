@@ -65,6 +65,8 @@ Industrial & applied projects
 Policy & governance
 ======
 * Member of the AFNOR / CEN-CENELEC committee on AI standards (2024–present)
+* Member of the advisory board of [Labelia](https://www.labelia.org/), a label for responsible AI (2026–present)
+* Member of the scientific committee *AI for Health* of the Occitanie Region and of the *Occitanie Sandbox* project (2025)
 * Advisor and expert on algorithm regulation for CNIL, the European Union and economic supervision bodies (2020–present)
 * Contributor to Confiance.AI and to the French national AI risk-assessment governance programs (2022–present)
 * Head of the ANR project *Regulation of AI*
@@ -92,6 +94,8 @@ Talks & invitations
 * Invited keynote speaker at international scientific and European industry conferences (World AI Summit 2025, ENBIS 2024, …)
 * Frequent invited visits to international universities (Columbia 2025, Montréal 2024, Dortmund 2024, Seattle 2023, …)
 * Regular presenter at NeurIPS, ICML, AISTATS and interdisciplinary AI conferences
+
+{% include talks-list.html %}
 
 Teaching
 ======
