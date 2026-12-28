@@ -75,7 +75,7 @@ Policy & governance
 
 Selected publications
 ======
-H-index 36, more than 100 publications in mathematics and machine learning. Full list on [HAL](https://hal.science/search/index/?q=authIdHal_s:jean-michel-loubes) and [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ).
+H-index 36, more than 100 publications in mathematics and machine learning. Full list on [HAL](https://hal.science/search/index/?q=authIdHal_s:jean-michel-loubes) and [Google Scholar](https://scholar.google.com/citations?user=FOjlzgoAAAAJ).
 
 * *Token-Efficient Change Detection in LLM APIs* — ICML (2026), with T. Chauvin, C. Lalanne, E. Le Merrer, F. Taïani, G. Tredan
 * *When majority rules, minority loses* — NeurIPS (2025)
@@ -98,9 +98,11 @@ Teaching
 
 Supervision
 ======
-Supervisor of 32 Ph.D. theses in probability, statistics, machine learning and trustworthy AI, in academia and industry.
+Supervisor of 36 Ph.D. theses in probability, statistics, machine learning and trustworthy AI, in academia and industry.
 
-**Current Ph.D. students:** Sena Ozgunay (CIFRE Continental), Mahdi Tavassoli (TUPLES European project), Valentin Lafargue (CIFRE TFC), Elena Marti de Diego (University of Navarra), Gayane Taturyan (Confiance.AI), Veronika Shilova (CIFRE L'Oréal & Artefact).
+**Current Ph.D. students:** Mohammed El Amin Belhad (CIFRE Berger-Levrault), Valentin Lafargue (CIFRE TFC), Baptiste Ferrere, Veronika Shilova (CIFRE L'Oréal & Artefact), Elena Marti de Diego (University of Navarra).
+
+**Recently defended:** Sena Ozgunay (CIFRE Continental, 2026), Mahdi Tavassoli Kejani (TUPLES European project, 2026), Gayane Taturyan (Confiance.ai, 2025).
 
 **Selected former students:** Alberto Gonzalez (Columbia University), Paula Gordaliza (University of Navarra; Best Spanish PhD Prize 2023), Clément Benesse (Université Paris Cité), Camille Champion (Université Paris Cité), Marouane Il Idrissi (UQAM), Lucas de Lara, Paul Rochet (ENAC), Thibault Espinasse (Lyon), Chloé Dimeglio (INSERM).
 

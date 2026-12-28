@@ -1,6 +1,17 @@
 # News, newest first. `date` is free text (e.g. "September 2026");
 # `text` is HTML. Only the first `site.news_shown` items appear on the home page.
 
+- date: December 2026
+  text: >-
+    Our article <a href="https://arxiv.org/abs/2612.16769">Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals</a>
+    (Ariel Guerra-Adames, Marta Avalos, Océane Doremus, Cédric Gil-Jardiné, Emmanuel Lagarde, Jean-Michel Loubes) has been
+    accepted to <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a> (Montréal), AI for Social Impact track.
+
+- date: December 2026
+  text: >-
+    Our article <a href="https://hal.science/hal-05889102">A Methodology to Measure Gender Bias in LLM Emotion Recognition from Enriched Multimodal Transcripts</a>
+    (Elodie Etienne, Valentin Lafargue, Chloé Clavel, Magalie Ochs, Jean-Michel Loubes) will be presented at ICAART 2027 (Valletta).
+
 - date: October 2026
   text: >-
     Our article <a href="https://arxiv.org/abs/2603.16749">Probing Cultural Signals in Large Language Models through Author Profiling</a>

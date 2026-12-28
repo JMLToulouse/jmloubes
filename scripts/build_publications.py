@@ -54,11 +54,11 @@ VENUE_RANK = [
     # Journals, national and other outlets
     "Stat. Soc.", "RSTI-ISI", "Dalloz IP/IT", "Book chapter",
     # Conferences, top tier
-    "NeurIPS", "ICML", "CVPR", "ECCV", "EMNLP", "AISTATS",
+    "NeurIPS", "ICML", "CVPR", "ECCV", "EMNLP", "AISTATS", "AAAI",
     # Conferences, strong
     "SaTML", "ECML PKDD", "ECAI", "MICCAI", "ICASSP", "ICMI", "ACL Findings",
     # Conferences, other
-    "PRICAI", "GSI", "LOD", "EWAF", "CLADAG", "PLS", "ERTS", "ITS World Congress", "OASIcs",
+    "ICAART", "PRICAI", "GSI", "LOD", "EWAF", "CLADAG", "PLS", "ERTS", "ITS World Congress", "OASIcs",
     "JdS", "RJCIA",
 ]
 
@@ -76,6 +76,8 @@ VENUE_ABBR = [
     (r"\bicml\b|international conference on machine learning(?!, optimization)", "ICML"),
     (r"satml|secure and trustworthy machine learning", "SaTML"),
     (r"aistats", "AISTATS"),
+    (r"\baaai\b", "AAAI"),
+    (r"\bicaart\b", "ICAART"),
     (r"ecml|knowledge discovery in databases", "ECML PKDD"),
     (r"\becai\b|european conference on artificial intelligence", "ECAI"),
     (r"icassp", "ICASSP"),

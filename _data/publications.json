@@ -91,6 +91,74 @@
   "app": ""
  },
  {
+  "key": "guerraadames2027growingold",
+  "type": "conference",
+  "themes": [
+   "evaluation-of-ai"
+  ],
+  "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+  "authors": [
+   "Ariel Guerra-Adames",
+   "Marta Avalos",
+   "Océane Doremus",
+   "Cédric Gil-Jardiné",
+   "Emmanuel Lagarde",
+   "Jean-Michel Loubes"
+  ],
+  "me": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "venue": "AAAI 2027 - 41st AAAI Conference on Artificial Intelligence, AI for Social Impact track",
+  "abbr": "AAAI",
+  "year": 2027,
+  "month": 2,
+  "doi": "",
+  "url": "https://arxiv.org/abs/2612.16769",
+  "pdf": "",
+  "hal": "",
+  "arxiv": "2612.16769",
+  "code": "",
+  "app": ""
+ },
+ {
+  "key": "etienne:hal-05889102",
+  "type": "conference",
+  "themes": [
+   "evaluation-of-ai"
+  ],
+  "title": "A Methodology to Measure Gender Bias in LLM Emotion Recognition from Enriched Multimodal Transcripts",
+  "authors": [
+   "Elodie Etienne",
+   "Valentin Lafargue",
+   "Chloé Clavel",
+   "Magalie Ochs",
+   "Jean-Michel Loubes"
+  ],
+  "me": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "venue": "ICAART 2027 - 19th International Conference on Agents and Artificial Intelligence",
+  "abbr": "ICAART",
+  "year": 2027,
+  "month": 2,
+  "doi": "",
+  "url": "https://hal.science/hal-05889102",
+  "pdf": "https://hal.science/hal-05889102/document",
+  "hal": "https://hal.science/hal-05889102",
+  "arxiv": "",
+  "code": "",
+  "app": ""
+ },
+ {
   "key": "rodriguezvitores:hal-04923829",
   "type": "journal",
   "themes": [
@@ -449,8 +517,8 @@
   "abbr": "EMNLP",
   "year": 2026,
   "month": 10,
-  "doi": "",
-  "url": "https://arxiv.org/abs/2603.16749",
+  "doi": "10.18653/2026.emnlp-main.316",
+  "url": "https://doi.org/10.18653/2026.emnlp-main.316",
   "pdf": "",
   "hal": "",
   "arxiv": "2603.16749",
@@ -612,6 +680,40 @@
   "pdf": "https://hal.science/hal-05712708v2/file/An%20Explainable%20GNN%20Framework%20for%20Component-Level%20Anomaly%20Diagnosis.pdf",
   "hal": "https://hal.science/hal-05712708",
   "arxiv": "2608.09246",
+  "code": "",
+  "app": ""
+ },
+ {
+  "key": "ariasserna2026defaultrisk",
+  "type": "preprint",
+  "themes": [
+   "evaluation-of-ai",
+   "machine-learning"
+  ],
+  "title": "Enhancing Default Risk Prediction Through Interpretable and Fair Machine Learning: Evidence from Colombia's Solidarity Sector",
+  "authors": [
+   "María Andrea Arias-Serna",
+   "Jhon Jair Quiza-Montealegre",
+   "Andrés Orozco-Duque",
+   "Elizabeth Granda-Rodriguez",
+   "Jean-Michel Loubes"
+  ],
+  "me": [
+   false,
+   false,
+   false,
+   false,
+   true
+  ],
+  "venue": "Preprints.org",
+  "abbr": "Preprint",
+  "year": 2026,
+  "month": 12,
+  "doi": "10.20944/preprints202612.0731.v1",
+  "url": "https://doi.org/10.20944/preprints202612.0731.v1",
+  "pdf": "",
+  "hal": "",
+  "arxiv": "",
   "code": "",
   "app": ""
  },

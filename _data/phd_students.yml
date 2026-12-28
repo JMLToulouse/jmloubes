@@ -3,6 +3,17 @@
 # website, and public profiles for current positions (checked 2026-10).
 # status: current | former. `end` is the defence date (or year). Leave unknown fields empty.
 
+- name: "Mohammed El Amin Belhad"
+  status: "current"
+  start: "2026"
+  end: ""
+  title: "Evaluation of agentic AI"
+  with: ["Nicolas Roussel (Inria Bordeaux)", "Mokhtar Billami (Berger-Levrault)"]
+  context: "CIFRE Berger-Levrault"
+  position: ""
+  university: ""
+  url: ""
+
 - name: "Valentin Lafargue"
   status: "current"
   start: "2025"
@@ -36,28 +47,6 @@
   university: "Université de Toulouse (EPE ; 2025-...)"
   url: "https://theses.fr/s407292"
 
-- name: "Mahdi Tavassoli Kejani"
-  status: "current"
-  start: "2023"
-  end: ""
-  title: "Apprentissage actif dans la détection et la réduction des biais"
-  with: []
-  context: "TUPLES European project"
-  position: ""
-  university: "Université de Toulouse (EPE ; 2025-...)"
-  url: "https://theses.fr/s372586"
-
-- name: "Sena Ozgunay"
-  status: "current"
-  start: "2023"
-  end: ""
-  title: "Détection d’anomalies robuste dans des environnements dynamiques de production"
-  with: ["Louise Travé-Massuyès"]
-  context: "CIFRE Continental"
-  position: ""
-  university: "Université de Toulouse (EPE ; 2025-...)"
-  url: "https://theses.fr/s391069"
-
 - name: "Elena Marti de Diego"
   status: "current"
   start: ""
@@ -68,6 +57,28 @@
   position: ""
   university: ""
   url: ""
+
+- name: "Sena Ozgunay"
+  status: "former"
+  start: "2023"
+  end: "2026"
+  title: "Réseaux de neurones sur graphes explicables pour la détection et le diagnostic d'anomalies"
+  with: ["Louise Travé-Massuyès"]
+  context: "CIFRE Continental"
+  position: ""
+  university: "Université de Toulouse (EPE ; 2025-...)"
+  url: "https://theses.fr/s391069"
+
+- name: "Mahdi Tavassoli Kejani"
+  status: "former"
+  start: "2023"
+  end: "2026"
+  title: "Réduction du biais algorithmique pour des réseaux de neurones sur des graphes avec des méthodes contrefactuelles"
+  with: []
+  context: "TUPLES European project"
+  position: ""
+  university: "Université de Toulouse (EPE ; 2025-...)"
+  url: "https://theses.fr/s372586"
 
 - name: "Gayane Taturyan"
   status: "former"
